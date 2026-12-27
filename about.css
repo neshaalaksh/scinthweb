@@ -1,0 +1,28 @@
+/* the About page: one long scroll through five 3D worlds (about.js), then the closing question */
+#trip{position:relative;height:980vh}
+.ride{position:sticky;top:0;height:100vh;height:100svh;z-index:2;overflow:clip}
+.words{position:absolute;left:var(--gut);top:var(--nav);bottom:4vh;width:min(36%,40*var(--u));display:grid;align-items:center}
+.words .chap{grid-area:1/1;opacity:0;visibility:visible;transform:translateY(22px);transition:opacity .28s,transform .28s}
+.words .chap.on{opacity:1;transform:none;transition:opacity .5s .08s,transform .7s .08s cubic-bezier(.2,.8,.3,1)}
+.words .w,.words .w p{color:#fff}
+.about h1,.about h2{font-size:clamp(30px,4.1*var(--u),90px)}
+.words p{font-size:clamp(16px,1.2*var(--u),21px);margin-top:clamp(16px,1.8*var(--u),34px)}
+.words .w .hint{color:#FF9A6B}.words .hint{font-size:clamp(23px,1.9*var(--u),34px);color:var(--hot)}
+.flat{display:none}
+.end{position:relative}
+.end>.wrap:first-child{padding-block:clamp(84px,11*var(--u),200px) clamp(50px,6*var(--u),110px)}
+.about .row{gap:12px;margin-top:clamp(22px,2.4*var(--u),44px)}
+.about .view.word{position:relative;inset:auto;width:min(62%,1100px);height:auto}
+
+.nogl #trip{height:auto;padding:calc(var(--nav) + 30px) var(--gut) 50px}.nogl .ride,.nogl .words{position:static;display:block;height:auto;width:auto;max-width:46em}
+.nogl .words .chap{opacity:1;transform:none;margin-bottom:54px}.nogl .words .w{color:var(--ink)}.nogl .words .w p{color:var(--body)}.nogl .words .hint{display:none}
+.nogl .flat{display:block;width:160px;height:160px;border-radius:50%}
+
+@media(max-height:720px) and (min-aspect-ratio:1/1){.about h1,.about h2{font-size:clamp(24px,6.4vh,46px)}.words p{margin-top:12px;line-height:1.48}}
+@media(max-height:500px) and (min-aspect-ratio:1/1){.words{width:34%}.words p{font-size:13.5px;line-height:1.42;margin-top:8px}.words .hint{font-size:20px}.about .row{margin-top:12px}.about .btn:not(#nav .btn){min-height:40px;padding:0 16px;font-size:14px}}
+@media(max-aspect-ratio:1/1){
+  .words{top:auto;right:var(--gut);width:auto;bottom:clamp(20px,4vh,48px);align-items:start}
+  .about h1,.about h2{font-size:clamp(27px,min(8.2vw,4.7vh),64px)}.words p{margin-top:clamp(10px,1.5vh,20px)}
+  .about .row{flex-wrap:wrap}.about .end .btn{padding:0 18px;font-size:15px}
+  .about .view.word{width:calc(78% - var(--gut))}
+}

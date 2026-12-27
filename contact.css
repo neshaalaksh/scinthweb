@@ -1,0 +1,19 @@
+/* the contact page: a letterbox and a calendar on a desk, and a room inside each (contact.js) */
+.contact #call{position:relative;color:var(--ink)}
+.contact #call h1{font-size:clamp(40px,6*var(--u),132px)}
+.contact #call .txt{width:min(40%,42*var(--u));transition:opacity .3s}.contact #call.fly .txt{opacity:0;pointer-events:none;transition-duration:.15s}
+/* every step sits just above the buttons */
+.contact #call .chap{align-self:end}
+.contact #call.in{color:#fff}.contact #call.in p{color:#ffffffd9}.contact #call.in #say{color:#FFD2BC}
+.contact #call:not(.in) .btn.light{background:var(--ink);color:#fff}.contact #call:not(.in) .btn.light:hover{background:var(--hot)}
+.contact #call:not(.in) .btn.line{border-color:#2B173255;color:var(--ink)}.contact #call:not(.in) .btn.line:hover{background:#2B173212}
+.contact #call.post .sw{display:none}
+.contact #call.hand{cursor:pointer}.contact #call .txt{cursor:auto}
+#note{display:block;width:100%;margin-top:clamp(16px,2.2*var(--u),40px);padding:0 0 10px;border:0;border-bottom:1.5px solid #ffffff73;border-radius:0;background:none;color:#fff;font:600 max(16px,1.1em)/1.5 Manrope,sans-serif;resize:none;outline:0;transition:border-color .2s}
+#note:focus{border-color:#fff}#note::placeholder{color:#ffffffa6}
+#email{color:#fff;font-size:16px;font-weight:600;text-underline-offset:.25em}
+.end{position:relative;background:#1A0C20}.end .cols::before{opacity:0}
+.contact .view.word{position:relative;inset:auto;width:min(62%,1100px);height:auto}
+.nogl .contact #call,.contact #call.flat{background:#3A1B3B}
+@media(max-height:500px) and (min-aspect-ratio:1/1){.contact #call h1{font-size:clamp(28px,11vh,48px)}#note{margin-top:8px;height:3.2em}}
+@media(max-aspect-ratio:1/1){.contact #call .txt{width:100%}.contact #call h1{font-size:clamp(40px,12vw,96px)}.contact #call .two{grid-template-rows:minmax(34svh,1fr) auto}.contact .view.word{width:calc(78% - var(--gut))}}
